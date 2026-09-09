@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there
 
-<!--
-**MrCapricornLiu/MrCapricornLiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Chenghao Liu**, a master's student at **Peking University**.
 
-Here are some ideas to get you started:
+## What I Work On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Language Models:** architecture, training, and inference methods for discrete-token and continuous diffusion language models.
+- **Agentic Systems:** memory, workflows, and data flywheels for LLM-based agents.
+
+## Experience
+
+- **Baidu - ERNIE:** pretraining architecture, training dynamics.
+- **ByteDance - TikTok:** continuous diffusion language models, VLM post-training.
+- **Samsung Research China:** VLM/VLA architecture.
+- **PKU - XLab:** VLM/VLA architecture, token efficiency, agents.
+  
+Graduating in **June 2027** and looking for **full-time opportunities**. Feel free to get in touch!
+
+[Homepage](https://mrcapricornliu.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=DSWMEjAAAAAJ) · [Email](mailto:chliu@stu.pku.edu.cn)
