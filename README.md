@@ -15,5 +15,5 @@ I'm **Chenghao Liu**, a master's student at **Peking University**.
 
 - **Baidu - ERNIE:** pretraining architecture, training dynamics.
 - **ByteDance - TikTok:** continuous diffusion language models, VLM post-training.
-- **Samsung Research China:** VLM/VLA architecture.
-- **PKU - XLab:** VLM/VLA architecture, token efficiency, agents.
+- **Samsung Research China:** VLM architecture.
+- **PKU - XLab:** VLM architecture, token efficiency, agents.
